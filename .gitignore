@@ -1,0 +1,82 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Generated plugin files
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Local development-only plugin (not required by the project)
+Plugins/VibeUE/
+
+# Generated build output; keep project icons and pak deny lists if added later
+Build/*
+!Build/*/
+Build/*/**
+!Build/**/PakBlacklist*.txt
+!Build/**/PakDenylist*.txt
+!Build/**/*.ico
+
+# IDE and generated project files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+.vsconfig
+
+# Compiled files and symbols
+*.obj
+*.o
+*.lo
+*.slo
+*.pch
+*.gch
+*.dll
+*.dylib
+*.so
+*.lib
+*.a
+*.la
+*.lai
+*.exe
+*.out
+*.app
+*.ipa
+*.pdb
+
+# Logs, temporary files, and OS metadata
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets and signing credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+google-services.json
+GoogleService-Info.plist
+*ServiceAccount*.json

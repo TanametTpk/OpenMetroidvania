@@ -1,0 +1,2 @@
+Hero: "Demon Lord! I will kill you!"
+Demon Lord: "Try."
