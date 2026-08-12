@@ -1,0 +1,3 @@
+Perica: "Asking about something"
+Endmin: "Answer the question"
+APerson: "kinda like that"

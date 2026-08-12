@@ -1,0 +1,3 @@
+King: "Hero, kill the Demon Lord."
+Hero: "Okay."
+King: "Good. Go."

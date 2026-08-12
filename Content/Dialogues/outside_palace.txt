@@ -1,0 +1,2 @@
+Hero: "Kill the Demon Lord. Easy."
+Hero: "I hope."
